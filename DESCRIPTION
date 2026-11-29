@@ -3,7 +3,7 @@ Package: jpgrid
 Title: Functions for the Grid Square Codes in Japan 
 Version: 0.4.0.9000
 Authors@R: 
-    person("Mizuki", "Uchida", , "uchidamizuki@vivaldi.net", role = c("aut", "cre"))
+    person("Mizuki", "Uchida", , "dev@uchidamizuki.com", role = c("aut", "cre"))
 Description: Provides functions for grid square codes in Japan
     (<https://www.stat.go.jp/english/data/mesh/index.html>).
     Generates the grid square codes from longitude/latitude, geometries, and 

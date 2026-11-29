@@ -1,3 +1,7 @@
+# jpgrid (development version)
+
+* Updated the maintainer email address to dev@uchidamizuki.com.
+
 # jpgrid 0.4.0
 
 - Add `grid_neighborhood()` and deprecate `grid_neighbor()`.

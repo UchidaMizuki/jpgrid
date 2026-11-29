@@ -14,6 +14,6 @@ Provides functions for grid square codes in Japan (\url{https://www.stat.go.jp/e
 \url{https://www.stat.go.jp/english/data/mesh/index.html}
 }
 \author{
-\strong{Maintainer}: Mizuki Uchida \email{uchidamizuki@vivaldi.net}
+\strong{Maintainer}: Mizuki Uchida \email{dev@uchidamizuki.com}
 
 }
